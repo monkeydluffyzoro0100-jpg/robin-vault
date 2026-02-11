@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robin Vault</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6b21a8">
+
+</head>
+<body class="anime-mode">
+
+<header>
+  <h1>🟣 Robin Vault</h1>
+
+  <div class="controls">
+    <button id="animeBtn" class="active">Anime</button>
+    <button id="mangaBtn">Manga</button>
+
+    <input type="text" id="searchInput" placeholder="Search...">
+
+    <select id="sortSelect">
+      <option value="newest">Newest</option>
+      <option value="az">A-Z</option>
+      <option value="progress">Progress %</option>
+    </select>
+
+    <button id="darkToggle">🌙</button>
+    <button id="addBtn">+ Add</button>
+  </div>
+</header>
+
+<nav>
+  <button class="nav-btn active" data-section="vault">Vault</button>
+  <button class="nav-btn" data-section="lists">Lists</button>
+  <button class="nav-btn" data-section="stats">Stats</button>
+</nav>
+
+<main>
+  <section id="vault" class="section active"></section>
+  <section id="lists" class="section"></section>
+  <section id="stats" class="section"></section>
+</main>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <h2>Add Entry</h2>
+    <input id="titleInput" placeholder="Title">
+    <input id="genreInput" placeholder="Genres">
+    <input id="totalInput" type="number" placeholder="Total Episodes/Chapters">
+    <input id="posterInput" type="file" accept="image/*">
+
+    <select id="statusInput">
+      <option value="planned">Planned</option>
+      <option value="watching">Watching</option>
+      <option value="completed">Completed</option>
+      <option value="dropped">Dropped</option>
+    </select>
+
+    <button id="saveEntry">Save</button>
+    <button id="closeModal">Cancel</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

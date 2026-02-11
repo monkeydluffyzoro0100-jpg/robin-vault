@@ -1,0 +1,121 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  transition: 0.3s;
+}
+
+body.anime-mode {
+  background-image: url("robin-anime.jpg");
+}
+
+body.manga-mode {
+  background-image: url("robin-manga.jpg");
+}
+
+body.dark-mode {
+  filter: brightness(0.6);
+}
+
+header {
+  background: rgba(0,0,0,0.8);
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #7e22ce;
+  color: white;
+}
+
+button.active {
+  background: gold;
+  color: black;
+}
+
+nav {
+  background: rgba(0,0,0,0.9);
+  padding: 10px;
+}
+
+.section {
+  display: none;
+  padding: 20px;
+  background: rgba(0,0,0,0.7);
+  min-height: 70vh;
+}
+
+.section.active { display: block; }
+
+.card {
+  background: rgba(0,0,0,0.85);
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  display: flex;
+  gap: 15px;
+}
+
+.card img {
+  width: 120px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-info { flex: 1; }
+
+.progress-bar {
+  height: 8px;
+  background: gray;
+  border-radius: 4px;
+  margin: 6px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: gold;
+  border-radius: 4px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden { display: none; }
+
+.modal-box {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, select {
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+}
